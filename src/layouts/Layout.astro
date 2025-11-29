@@ -1,0 +1,53 @@
+---
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+import Navbar from '../components/Navbar.astro';
+---
+
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="第63回 福岡県小学校理科教育研究大会・北九州大会" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title} | 第63回 福岡県小学校理科教育研究大会</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+	</head>
+	<body class="font-sans bg-slate-50 text-slate-800 antialiased">
+		<Navbar />
+		<main class="min-h-screen">
+			<slot />
+		</main>
+		<footer class="bg-slate-800 text-white py-8 mt-12">
+			<div class="container mx-auto px-4 text-center">
+				<p class="mb-2">第63回 福岡県小学校理科教育研究大会・北九州大会</p>
+				<p class="text-sm text-slate-400">&copy; 2025 福岡県小学校理科教育研究会 / 北九州市小学校理科教育研究会</p>
+			</div>
+		</footer>
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--accent: 136, 58, 234;
+		--accent-light: 224, 204, 250;
+		--accent-dark: 49, 10, 101;
+		--accent-gradient: linear-gradient(
+			45deg,
+			rgb(var(--accent)),
+			rgb(var(--accent-light)) 30%,
+			white 60%
+		);
+	}
+	html {
+		font-family: 'Noto Sans JP', sans-serif;
+		scroll-behavior: smooth;
+	}
+</style>

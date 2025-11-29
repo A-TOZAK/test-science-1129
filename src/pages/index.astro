@@ -1,0 +1,178 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ScheduleTable from '../components/ScheduleTable.astro';
+---
+
+<Layout title="ホーム">
+	<!-- Hero Section -->
+	<section class="bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white py-20 lg:py-32 relative overflow-hidden">
+		<div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+		<div class="container mx-auto px-4 relative z-10 text-center">
+			<p class="text-blue-200 font-bold tracking-wider mb-4 text-lg">第63回 福岡県小学校理科教育研究大会・北九州大会</p>
+			<h1 class="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8">
+				問題解決を楽しむ<br class="md:hidden" />理科学習の創造
+			</h1>
+			<p class="text-xl md:text-2xl text-blue-100 font-light mb-12">
+				～児童も教師も楽しめる授業を目指して～
+			</p>
+			<div class="inline-block bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg px-8 py-4">
+				<p class="text-lg font-medium">
+					<span class="block md:inline mb-2 md:mb-0 md:mr-6">📅 2025年11月21日（金）</span>
+					<span class="block md:inline">📍 北九州市立藤松小学校</span>
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Overview Section -->
+	<section class="py-16 bg-white">
+		<div class="container mx-auto px-4 max-w-4xl">
+			<h2 class="text-3xl font-bold text-center text-slate-800 mb-12 relative pb-4 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-600">
+				大会概要
+			</h2>
+			<div class="grid md:grid-cols-2 gap-8">
+				<div class="bg-slate-50 p-8 rounded-xl border border-slate-100 shadow-sm">
+					<h3 class="text-xl font-bold text-blue-800 mb-4 flex items-center">
+						<span class="text-2xl mr-2">🏫</span> 会場
+					</h3>
+					<p class="text-slate-700 leading-relaxed">
+						<strong>北九州市立藤松小学校</strong><br>
+						（および記念講演会場）
+					</p>
+				</div>
+				<div class="bg-slate-50 p-8 rounded-xl border border-slate-100 shadow-sm">
+					<h3 class="text-xl font-bold text-blue-800 mb-4 flex items-center">
+						<span class="text-2xl mr-2">🤝</span> 主催
+					</h3>
+					<ul class="text-slate-700 space-y-2">
+						<li>福岡県小学校理科教育研究会</li>
+						<li>北九州市小学校理科教育研究会</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Research Concept Section -->
+	<section class="py-16 bg-slate-50">
+		<div class="container mx-auto px-4 max-w-5xl">
+			<h2 class="text-3xl font-bold text-center text-slate-800 mb-12 relative pb-4 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-600">
+				研究の構想
+			</h2>
+			
+			<div class="bg-white p-8 md:p-12 rounded-2xl shadow-lg mb-12">
+				<h3 class="text-2xl font-bold text-center text-slate-800 mb-8">目指す児童の姿</h3>
+				<div class="flex flex-col md:flex-row items-center justify-center gap-6 text-center">
+					<div class="bg-blue-50 px-6 py-4 rounded-full text-blue-800 font-bold border border-blue-200">『なぜ？』を見いだす</div>
+					<div class="text-slate-400 text-2xl">➔</div>
+					<div class="bg-blue-50 px-6 py-4 rounded-full text-blue-800 font-bold border border-blue-200">自分たちで問題解決</div>
+					<div class="text-slate-400 text-2xl">➔</div>
+					<div class="bg-blue-50 px-6 py-4 rounded-full text-blue-800 font-bold border border-blue-200">『なるほど！』『すごい！』</div>
+				</div>
+			</div>
+
+			<div class="grid md:grid-cols-2 gap-8">
+				<!-- Strategy 1 -->
+				<div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-blue-500">
+					<div class="flex items-center mb-6">
+						<div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-xl mr-4">1</div>
+						<h3 class="text-xl font-bold text-slate-800">問題解決を楽しむ基盤となる<br>単元展開の工夫</h3>
+					</div>
+					<ul class="space-y-4">
+						<li class="flex items-start">
+							<span class="text-blue-500 mr-2 mt-1">●</span>
+							<span class="text-slate-700">「ズレ（矛盾）」を生み出す体験活動や事象提示（素朴概念・既習・他者とのズレ）</span>
+						</li>
+						<li class="flex items-start">
+							<span class="text-blue-500 mr-2 mt-1">●</span>
+							<span class="text-slate-700">ズレの「見える化」による自己課題の設定</span>
+						</li>
+					</ul>
+				</div>
+
+				<!-- Strategy 2 -->
+				<div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-indigo-500">
+					<div class="flex items-center mb-6">
+						<div class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold text-xl mr-4">2</div>
+						<h3 class="text-xl font-bold text-slate-800">自分事の問題解決へとつながる<br>結果から考察の工夫</h3>
+					</div>
+					<ul class="space-y-4">
+						<li class="flex items-start">
+							<span class="text-indigo-500 mr-2 mt-1">●</span>
+							<span class="text-slate-700">「結果の見通し（こうなるはず！）」を持つことで、結果と考察をスムーズにつなぐ</span>
+						</li>
+						<li class="flex items-start">
+							<span class="text-indigo-500 mr-2 mt-1">●</span>
+							<span class="text-slate-700">ICT（GIGA端末）を活用した結果の共有と考察の深化</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Schedule Section -->
+	<section class="py-16 bg-white">
+		<div class="container mx-auto px-4 max-w-4xl">
+			<h2 class="text-3xl font-bold text-center text-slate-800 mb-12 relative pb-4 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-600">
+				日程
+			</h2>
+			<ScheduleTable />
+		</div>
+	</section>
+
+	<!-- Access Section -->
+	<section class="py-16 bg-slate-50">
+		<div class="container mx-auto px-4 max-w-4xl">
+			<h2 class="text-3xl font-bold text-center text-slate-800 mb-12 relative pb-4 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-600">
+				会場アクセス
+			</h2>
+			<div class="bg-white p-8 rounded-xl shadow-md">
+				<div class="mb-8">
+					<h3 class="text-xl font-bold text-slate-800 mb-2">北九州市立藤松小学校</h3>
+					<p class="text-slate-600">〒800-0044 北九州市門司区藤松1丁目19-1</p>
+				</div>
+				
+				<div class="space-y-4 mb-8">
+					<div class="flex items-start">
+						<span class="bg-blue-100 text-blue-800 text-xs font-bold px-2 py-1 rounded mt-1 mr-3">車</span>
+						<p class="text-slate-700">東門から入場してください（カーナビ設定：「ふじまつパン工房」推奨）</p>
+					</div>
+					<div class="flex items-start">
+						<span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded mt-1 mr-3">駐車場</span>
+						<div>
+							<p class="text-slate-700">市外参加者：会場内に駐車場あり</p>
+							<p class="text-slate-700">市内参加者：西門司小学校へ駐車（徒歩10分）</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Google Maps Embed Placeholder -->
+				<div class="w-full h-64 bg-slate-200 rounded-lg flex items-center justify-center text-slate-500">
+					<iframe 
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.6667686738!2d130.9355!3d33.8985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3543bf6f6f6f6f6f%3A0x1234567890abcdef!2z5YyX5Lmd5bee5biC56uL6Jek5p2-5bCP5a2m5qCh!5e0!3m2!1sja!2sjp!4v1620000000000!5m2!1sja!2sjp" 
+						width="100%" 
+						height="100%" 
+						style="border:0;" 
+						allowfullscreen="" 
+						loading="lazy"
+						class="rounded-lg"
+					></iframe>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Survey Section -->
+	<section class="py-16 bg-blue-900 text-white text-center">
+		<div class="container mx-auto px-4">
+			<h2 class="text-2xl md:text-3xl font-bold mb-6">アンケートのお願い</h2>
+			<p class="mb-8 text-blue-100 max-w-2xl mx-auto">
+				大会終了後、より良い大会運営のためにアンケートへのご協力をお願いいたします。
+			</p>
+			<a href="#" class="inline-block bg-white text-blue-900 font-bold py-3 px-8 rounded-full hover:bg-blue-50 transition-colors shadow-lg transform hover:-translate-y-1">
+				アンケートに回答する
+			</a>
+		</div>
+	</section>
+</Layout>

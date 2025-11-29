@@ -1,0 +1,29 @@
+---
+import GradePageLayout from '../layouts/GradePageLayout.astro';
+---
+
+<GradePageLayout
+  grade="第6学年"
+  title="私たちの生活と電気"
+  teacher="藤澤 早希（北九州市立西小倉小学校）"
+  venue="6年1組教室（少人数教室）"
+  goal="発電・蓄電・変換の仕組みを理解し、効率的な利用（プログラミング含む）について考える。"
+  color="purple"
+>
+  <ul class="space-y-6">
+    <li class="flex items-start bg-purple-50 p-6 rounded-lg">
+      <span class="flex-shrink-0 w-8 h-8 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold mr-4 mt-1">1</span>
+      <div>
+        <h3 class="font-bold text-lg text-slate-800 mb-2">消費電力の比較実験</h3>
+        <p>豆電球と発光ダイオード（LED）の消費電力の違いを実験で比較し、電気の変換効率について実感を持って理解します。</p>
+      </div>
+    </li>
+    <li class="flex items-start bg-purple-50 p-6 rounded-lg">
+      <span class="flex-shrink-0 w-8 h-8 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold mr-4 mt-1">2</span>
+      <div>
+        <h3 class="font-bold text-lg text-slate-800 mb-2">プログラミングによる効率化</h3>
+        <p>MESHを用いたプログラミング体験を通じ、身近な電気の効率的な利用について考え、実践的な問題解決能力を育みます。</p>
+      </div>
+    </li>
+  </ul>
+</GradePageLayout>

@@ -1,0 +1,65 @@
+---
+const navItems = [
+  { href: '/', label: 'ホーム' },
+  { href: '/grade3', label: '3年生' },
+  { href: '/grade4', label: '4年生' },
+  { href: '/grade5', label: '5年生' },
+  { href: '/grade6', label: '6年生' },
+];
+---
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="/" class="font-bold text-xl text-blue-800 hover:text-blue-600 transition-colors">
+        福岡県小理研・北九州大会
+      </a>
+      
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-6">
+        {navItems.map(item => (
+          <a 
+            href={item.href} 
+            class="text-slate-600 hover:text-blue-600 font-medium transition-colors py-2"
+          >
+            {item.label}
+          </a>
+        ))}
+      </div>
+
+      <!-- Mobile Menu Button (Simple implementation) -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-slate-600 hover:text-blue-600 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Panel -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4">
+      <div class="flex flex-col space-y-2">
+        {navItems.map(item => (
+          <a 
+            href={item.href} 
+            class="text-slate-600 hover:text-blue-600 hover:bg-slate-50 px-4 py-2 rounded transition-colors"
+          >
+            {item.label}
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  }
+</script>
